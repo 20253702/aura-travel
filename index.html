@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Aura Travel Agency - Pure Luxury Escapes & Curated Getaways"
+    />
+    <title>Aura Travel - Luxury Escapes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <nav class="nav-container">
+        <a href="index.html" class="logo">AURA<span>.</span></a>
+
+        <input type="checkbox" id="menu-toggle" class="menu-checkbox" />
+        <label for="menu-toggle" class="menu-label">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="tours.html">Tours</a></li>
+          <li><a href="hotels.html">Hotels</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Curate Your <span>Luxury</span> Escape</h1>
+        <p>
+          Discover rare destinations, boutique five-star accommodations, and
+          bespoke itineraries designed with pristine attention to detail.
+        </p>
+        <a href="destinations.html" class="btn btn-accent">Explore Journeys</a>
+      </div>
+    </section>
+
+    <div class="container" style="padding-top: 0; padding-bottom: 0">
+      <div class="search-widget">
+        <div class="search-field">
+          <label for="dest">Destination</label>
+          <select id="dest" name="destination">
+            <option>The Maldives</option>
+            <option>Amalfi Coast, Italy</option>
+            <option>Swiss Alps, Switzerland</option>
+            <option>Kyoto Temples, Japan</option>
+          </select>
+        </div>
+        <div class="search-field">
+          <label for="date">Travel Date</label>
+          <input type="date" id="date" name="travel-date" />
+        </div>
+        <div class="search-field">
+          <label for="guests">Guests</label>
+          <input type="number" id="guests" name="guests" min="1" />
+        </div>
+        <div class="search-field" style="justify-content: flex-end">
+          <button class="btn btn-primary" style="width: 100%; height: 46px">
+            Search Escapes
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Popular Destinations Intro -->
+    <section class="container">
+      <div class="section-header">
+        <h2>Pristine Destinations</h2>
+        <p>
+          Hand-picked global corners where cultural heritage integrates smoothly
+          with five-star luxury.
+        </p>
+      </div>
+
+      <div class="card-grid">
+        <!-- Destination 1 -->
+        <article class="card">
+          <div class="card-img-wrapper">
+            <img
+              src="images/maldives_lagoon.avif"
+              alt="Maldives lagoon"
+              class="card-img"
+            />
+            <span class="card-tag">Islands</span>
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">The Maldives</h3>
+            <p class="card-desc">
+              Sleep directly over the translucent blue lagoon waters with
+              complete isolated luxury and butler services.
+            </p>
+            <div class="card-footer">
+              <div class="card-price">
+                starting at <span>$1,450 / night</span>
+              </div>
+              <a
+                href="destinations.html"
+                class="btn btn-outline"
+                style="padding: 0.5rem 1rem"
+                >View Details</a
+              >
+            </div>
+          </div>
+        </article>
+
+        <!-- Destination 2 -->
+        <article class="card">
+          <div class="card-img-wrapper">
+            <img
+              src="images/zermatt_switzerland.avif"
+              alt="Swiss Alps peak"
+              class="card-img"
+            />
+            <span class="card-tag">Mountain</span>
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">Zermatt, Switzerland</h3>
+            <p class="card-desc">
+              Experience iconic peak views, cozy mountain chalet life, and
+              ski-to-door access in the Swiss Alps.
+            </p>
+            <div class="card-footer">
+              <div class="card-price">
+                starting at <span>$920 / night</span>
+              </div>
+              <a
+                href="destinations.html"
+                class="btn btn-outline"
+                style="padding: 0.5rem 1rem"
+                >View Details</a
+              >
+            </div>
+          </div>
+        </article>
+
+        <!-- Destination 3 -->
+        <article class="card">
+          <div class="card-img-wrapper">
+            <img
+              src="images/kyoto_shrine.avif"
+              alt="Kyoto Shrine"
+              class="card-img"
+            />
+            <span class="card-tag">Cultural</span>
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">Kyoto, Japan</h3>
+            <p class="card-desc">
+              Peaceful bamboo forests, traditional wooden villas, and beautiful,
+              historic temples.
+            </p>
+            <div class="card-footer">
+              <div class="card-price">
+                starting at <span>$680 / night</span>
+              </div>
+              <a
+                href="destinations.html"
+                class="btn btn-outline"
+                style="padding: 0.5rem 1rem"
+                >View Details</a
+              >
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Global Footer -->
+    <footer class="footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" style="color: #ffffff"
+            >AURA<span>.</span></a
+          >
+          <p>
+            Designing premium worldwide journeys with tailored hospitality and
+            luxury accommodations since 2015.
+          </p>
+        </div>
+        <div class="footer-nav">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="tours.html">Luxury Tours</a></li>
+            <li><a href="hotels.html">Five-Star Hotels</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="gallery.html">Gallery Portfolio</a></li>
+            <li><a href="contact.html">Get in Touch</a></li>
+            <li><a href="contact.html">FAQ Help</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav">
+          <h4>Follow Us</h4>
+          <div class="footer-socials">
+            <a href="#" class="social-circle" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#" class="social-circle" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a href="#" class="social-circle" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Aura Luxury Travel Ltd</p>
+      </div>
+    </footer>
+  </body>
+</html>

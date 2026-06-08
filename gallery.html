@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel Portfolio - Aura Travel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- Navigation -->
+    <header class="header">
+      <nav class="nav-container">
+        <a href="index.html" class="logo">AURA<span>.</span></a>
+        <input type="checkbox" id="menu-toggle" class="menu-checkbox" />
+        <label for="menu-toggle" class="menu-label">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="tours.html">Tours</a></li>
+          <li><a href="hotels.html">Hotels</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Banner -->
+    <section
+      class="subpage-banner"
+      style="
+        background-image:
+          linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.75)),
+          url(&quot;images/gallery_background.avif&quot;);
+      "
+    >
+      <h1>Visual Inspirations</h1>
+      <p>A photographic capture of rare, bespoke travel moments</p>
+    </section>
+
+    <!-- Masonry Grid -->
+    <section class="container">
+      <div class="gallery-grid">
+        <div class="gallery-item big">
+          <img
+            src="images/arid_canyon_drive.avif"
+            alt="Arid Canyon drive"
+            class="gallery-img"
+          />
+          <div class="gallery-overlay">
+            <h3>Desert Horizons</h3>
+            <span>Road expedition, Western USA</span>
+          </div>
+        </div>
+
+        <div class="gallery-item tall">
+          <img
+            src="images/tropical_seaside.avif"
+            alt="Tropical seaside beach"
+            class="gallery-img"
+          />
+          <div class="gallery-overlay">
+            <h3>The Blue Hour</h3>
+            <span>Maldives, Indian Ocean</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img
+            src="images/lake_boat.avif"
+            alt="Lake boat ride"
+            class="gallery-img"
+          />
+          <div class="gallery-overlay">
+            <h3>Prismatic Alpine Lakes</h3>
+            <span>Rocky Mountains, Canada</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img
+            src="images/snow_mountain_view.avif"
+            alt="Snow Mountain view"
+            class="gallery-img"
+          />
+          <div class="gallery-overlay">
+            <h3>Peak Splendor</h3>
+            <span>Zermatt Valley, Switzerland</span>
+          </div>
+        </div>
+
+        <div class="gallery-item wide">
+          <img
+            src="images/vivid_starry_sky.avif"
+            alt="Vivid starry sky"
+            class="gallery-img"
+          />
+          <div class="gallery-overlay">
+            <h3>Nebula Canopy</h3>
+            <span>Astro-photography Tour, Atacama</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img
+            src="images/traditional_shrine.avif"
+            alt="Traditional shrine"
+            class="gallery-img"
+          />
+          <div class="gallery-overlay">
+            <h3>Bamboo Forest Whispers</h3>
+            <span>Arashiyama Shrine, Kyoto</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" style="color: #ffffff"
+            >AURA<span>.</span></a
+          >
+          <p>
+            Designing premium worldwide journeys with tailored hospitality and
+            luxury accommodations since 2015.
+          </p>
+        </div>
+        <div class="footer-nav">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="tours.html">Luxury Tours</a></li>
+            <li><a href="hotels.html">Five-Star Hotels</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="gallery.html">Gallery Portfolio</a></li>
+            <li><a href="contact.html">Get in Touch</a></li>
+            <li><a href="contact.html">FAQ Help</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav">
+          <h4>Follow Us</h4>
+          <div class="footer-socials">
+            <a href="#" class="social-circle" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#" class="social-circle" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a href="#" class="social-circle" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          &copy; 2026 Aura Luxury Travel Ltd. Created for Web Programming Final
+          Project.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

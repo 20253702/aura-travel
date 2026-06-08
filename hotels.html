@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Five-Star Hotels - Aura Travel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <nav class="nav-container">
+        <a href="index.html" class="logo">AURA<span>.</span></a>
+        <input type="checkbox" id="menu-toggle" class="menu-checkbox" />
+        <label for="menu-toggle" class="menu-label">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="tours.html">Tours</a></li>
+          <li><a href="hotels.html" class="active">Hotels</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Subpage Banner -->
+    <section
+      class="subpage-banner"
+      style="
+        background-image:
+          linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.75)),
+          url(&quot;images/hotels_background.avif&quot;);
+      "
+    >
+      <h1>Ultra-Luxury Resorts</h1>
+      <p>A handpicked list of five-star global hideaways</p>
+    </section>
+
+    <!-- Large Split Layout List -->
+    <section class="container">
+      <div class="split-hotel-layout">
+        <!-- Hotel 1 -->
+        <div class="split-hotel-card">
+          <div
+            class="hotel-visuals"
+            style="
+              background: url(&quot;images/aetheria_resort.avif&quot;)
+                center/cover no-repeat;
+            "
+          ></div>
+
+          <div class="hotel-details">
+
+            <span class="stars">★★★★★</span>
+            <h2 style="font-size: 1.85rem; margin: 0.5rem 0 1rem 0">
+              Aetheria Oasis Resort
+            </h2>
+            <p style="color: #64748b; margin-bottom: 1.5rem">
+              Nestled directly over pristine waters with private glass bottom
+              view panels, plunge pools, and tailored individual wellness
+              routines.
+            </p>
+
+            <div class="hotel-amenities-mini">
+              <span class="amenity-pill">Overwater Bungalow</span>
+              <span class="amenity-pill">Private Pool</span>
+              <span class="amenity-pill">Spa</span>
+            </div>
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                border-top: 1px solid #e2e8f0;
+                padding-top: 1.5rem;
+              "
+            >
+              <div>
+                <span style="color: #64748b; font-size: 0.85rem"
+                  >Average rate</span
+                >
+                <p
+                  style="
+                    font-size: 1.5rem;
+                    font-weight: 700;
+                    color: #38bdf8;
+                    font-family: Poppins, sans-serif;
+                  "
+                >
+                  $1,800
+                  <span
+                    style="font-size: 0.9rem; font-weight: 400; color: #64748b"
+                    >/ night</span
+                  >
+                </p>
+              </div>
+              <a href="contact.html" class="btn btn-primary">Book Villa</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hotel 2 -->
+        <div class="split-hotel-card">
+          <div
+            class="hotel-visuals"
+            style="
+              background: url(&quot;images/summit_chalet.avif&quot;)
+                center/cover no-repeat;
+            "
+          ></div>
+          
+          <div class="hotel-details">
+            <span class="stars">★★★★★</span>
+            <h2 style="font-size: 1.85rem; margin: 0.5rem 0 1rem 0">
+              The Summit Chalet & Spa
+            </h2>
+            <p style="color: #64748b; margin-bottom: 1.5rem">
+              Surrounded by pristine pine forests and snowy mountains, featuring
+              private hot tubs, log fireplaces, and personal ski trainers.
+            </p>
+            <div class="hotel-amenities-mini">
+              <span class="amenity-pill">Slope Access</span>
+              <span class="amenity-pill">Outdoor Hot Tub</span>
+              <span class="amenity-pill">Michelin Star Dining</span>
+            </div>
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                border-top: 1px solid #e2e8f0;
+                padding-top: 1.5rem;
+              "
+            >
+              <div>
+                <span style="color: #64748b; font-size: 0.85rem"
+                  >Average rate</span
+                >
+                <p
+                  style="
+                    font-size: 1.5rem;
+                    font-weight: 700;
+                    color: #38bdf8;
+                    font-family: Poppins, sans-serif;
+                  "
+                >
+                  $1,400
+                  <span
+                    style="font-size: 0.9rem; font-weight: 400; color: #64748b"
+                    >/ night</span
+                  >
+                </p>
+              </div>
+              <a href="contact.html" class="btn btn-primary">Book Suite</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Amenities Grid Section -->
+    <section class="amenities-section container" style="border-radius: 6px">
+      <div class="container">
+
+        <div class="section-header">
+          <h2>Uncompromised Luxuries</h2>
+          <p>
+            Amenities guaranteed at every elite property under the Aura
+            collection portfolio.
+          </p>
+        </div>
+
+        <div class="amenities-grid">
+
+          <div class="amenity-card">
+            <div class="amenity-icon"><i class="fa-solid fa-spa"></i></div>
+            <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem">
+              Thermal Wellness
+            </h3>
+            <p style="font-size: 0.9rem; color: #64748b">
+              Holistic herbal steam treatment chambers.
+            </p>
+          </div>
+          <div class="amenity-card">
+            <div class="amenity-icon">
+              <i class="fa-solid fa-person-swimming"></i>
+            </div>
+            <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem">
+              Infinity Pools
+            </h3>
+            <p style="font-size: 0.9rem; color: #64748b">
+              Heated panoramic pools blending into the landscape.
+            </p>
+          </div>
+          <div class="amenity-card">
+            <div class="amenity-icon">
+              <i class="fa-solid fa-wine-glass"></i>
+            </div>
+            <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem">
+              Bespoke Wine Cellars
+            </h3>
+            <p style="font-size: 0.9rem; color: #64748b">
+              Rare reserve vintages curated by sommelier masters.
+            </p>
+          </div>
+          <div class="amenity-card">
+            <div class="amenity-icon">
+              <i class="fa-solid fa-helicopter"></i>
+            </div>
+            <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem">
+              Private Heliports
+            </h3>
+            <p style="font-size: 0.9rem; color: #64748b">
+              Hassle-free, direct luxury arrival transfers.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+      <div class="footer-grid">
+        
+        <div class="footer-brand">
+          <a href="index.html" class="logo" style="color: #ffffff"
+            >AURA<span>.</span></a
+          >
+          <p>
+            Designing premium worldwide journeys with tailored hospitality and
+            luxury accommodations since 2015.
+          </p>
+        </div>
+        <div class="footer-nav">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="tours.html">Luxury Tours</a></li>
+            <li><a href="hotels.html">Five-Star Hotels</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="gallery.html">Gallery Portfolio</a></li>
+            <li><a href="contact.html">Get in Touch</a></li>
+            <li><a href="contact.html">FAQ Help</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav">
+          <h4>Follow Us</h4>
+          <div class="footer-socials">
+            <a href="#" class="social-circle" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#" class="social-circle" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a href="#" class="social-circle" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          &copy; 2026 Aura Luxury Travel Ltd. Created for Web Programming Final
+          Project.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

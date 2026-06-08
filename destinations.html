@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Curated Destinations - Aura Travel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <nav class="nav-container">
+        <a href="index.html" class="logo">AURA<span>.</span></a>
+        <input type="checkbox" id="menu-toggle" class="menu-checkbox" />
+        <label for="menu-toggle" class="menu-label">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html" class="active">Destinations</a></li>
+          <li><a href="tours.html">Tours</a></li>
+          <li><a href="hotels.html">Hotels</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Banner -->
+    <section
+      class="subpage-banner"
+      style="
+        background-image:
+          linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.75)),
+          url(&quot;images/destinations_background.avif&quot;);
+      "
+    >
+      <h1>Global Paradises</h1>
+      <p>Hand-Selected Destinations Tailored to You</p>
+    </section>
+
+    <!-- Destinations Detail Cards -->
+    <section class="container">
+      <div class="section-header">
+        <h2>Browse by Region</h2>
+        <p>
+          Whether you're looking for peaceful seaside rest or a high-altitude
+          hike, we've carefully organized our trips to offer unforgettable
+          travel experiences.
+        </p>
+      </div>
+
+      <div class="card-grid">
+        <!-- Card 1 -->
+        <article class="card">
+          <div class="card-img-wrapper">
+            <img
+              src="images/santorini_sunset.avif"
+              alt="Santorini sunset"
+              class="card-img"
+            />
+            <span class="card-tag">Coastal Mediterranean</span>
+          </div>
+          <div class="card-content">
+            <div class="card-meta">
+              <span>Greece</span>
+              <span class="stars">★★★★★</span>
+            </div>
+            <h3 class="card-title">Santorini Escape</h3>
+            <p class="card-desc">
+              Walk down winding paths lined with beautiful white villas
+              overlooking the sea, and enjoy private sunset boat tours on the
+              Mediterranean water.
+            </p>
+            <div class="card-footer">
+              <div class="card-price">average trip <span>$4,120</span></div>
+              <a
+                href="contact.html"
+                class="btn btn-primary"
+                style="padding: 0.5rem 1rem"
+                >Inquire</a
+              >
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card">
+          <div class="card-img-wrapper">
+            <img
+              src="images/camper_in_forest.avif"
+              alt="Camper in forest"
+              class="card-img"
+            />
+            <span class="card-tag">Wilderness Escape</span>
+          </div>
+          <div class="card-content">
+            <div class="card-meta">
+              <span>Canada</span>
+              <span class="stars">★★★★★</span>
+            </div>
+            <h3 class="card-title">Banff Wilderness</h3>
+            <p class="card-desc">
+              Hike and camp in private pine cabins situated near pristine, clear
+              mountain lakes and epic peaks in the Canadian Rockies.
+            </p>
+            <div class="card-footer">
+              <div class="card-price">average trip <span>$3,450</span></div>
+              <a
+                href="contact.html"
+                class="btn btn-primary"
+                style="padding: 0.5rem 1rem"
+                >Inquire</a
+              >
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card">
+          <div class="card-img-wrapper">
+            <img src="images/egypt.avif" alt="Egypt ruins" class="card-img" />
+            <span class="card-tag">Historical Tour</span>
+          </div>
+          <div class="card-content">
+            <div class="card-meta">
+              <span>Egypt</span>
+              <span class="stars">★★★★★</span>
+            </div>
+            <h3 class="card-title">Giza & Nile Cruising</h3>
+            <p class="card-desc">
+              Travel back in time with private archaeologists to explore the
+              iconic pyramids and cruise the Nile on a boutique traditional
+              yacht.
+            </p>
+            <div class="card-footer">
+              <div class="card-price">average trip <span>$5,200</span></div>
+              <a
+                href="contact.html"
+                class="btn btn-primary"
+                style="padding: 0.5rem 1rem"
+                >Inquire</a
+              >
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" style="color: #ffffff"
+            >AURA<span>.</span></a
+          >
+          <p>
+            Designing premium worldwide journeys with tailored hospitality and
+            luxury accommodations since 2015.
+          </p>
+        </div>
+        <div class="footer-nav">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="tours.html">Luxury Tours</a></li>
+            <li><a href="hotels.html">Five-Star Hotels</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="gallery.html">Gallery Portfolio</a></li>
+            <li><a href="contact.html">Get in Touch</a></li>
+            <li><a href="contact.html">FAQ Help</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav">
+          <h4>Follow Us</h4>
+          <div class="footer-socials">
+            <a href="#" class="social-circle" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#" class="social-circle" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a href="#" class="social-circle" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          &copy; 2026 Aura Luxury Travel Ltd. Created for Web Programming Final
+          Project.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

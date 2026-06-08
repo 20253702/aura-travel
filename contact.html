@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Get in Touch - Aura Travel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- Navigation -->
+    <header class="header">
+      <nav class="nav-container">
+        <a href="index.html" class="logo">AURA<span>.</span></a>
+        <input type="checkbox" id="menu-toggle" class="menu-checkbox" />
+        <label for="menu-toggle" class="menu-label">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="tours.html">Tours</a></li>
+          <li><a href="hotels.html">Hotels</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Banner -->
+    <section
+      class="subpage-banner"
+      style="
+        background-image:
+          linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.75)),
+          url(&quot;images/contact_background.avif&quot;);
+      "
+    >
+      <h1>Bespoke Planning</h1>
+      <p>Begin designing your premium escape with an advisor</p>
+    </section>
+
+    <!-- Contact Form & Info Grid -->
+    <main class="container contact-split">
+      <div class="contact-info">
+        <div>
+          <h2 style="font-size: 2rem; margin-bottom: 1rem">
+            Let's Design Together
+          </h2>
+          <p style="color: #64748b">
+            Our experienced travel advisors handle everything from matching
+            flight schedules to securing exclusive reservations, ensuring a
+            seamless luxury vacation.
+          </p>
+        </div>
+
+        <div class="info-block">
+          <h3>
+            <i class="fa-solid fa-location-dot info-icon"></i>
+            Corporate Office
+          </h3>
+          <p>35 Centum Jungang-ro, Haeundae-gu Busan 48058, South Korea</p>
+        </div>
+
+        <div class="info-block">
+          <h3>
+            <i class="fa-solid fa-envelope info-icon"></i>
+            General Inquiries
+          </h3>
+          <a href="mailto:hello@auratravel.co.kr">hello@auratravel.co.kr</a>
+        </div>
+
+        <div class="info-block">
+          <h3>
+            <i class="fa-solid fa-phone info-icon"></i>
+            Direct Concierge
+          </h3>
+          <p>+82 51-468-9000</p>
+        </div>
+      </div>
+
+      <!-- Inquiry Input Form Card -->
+      <div class="form-card">
+        <h2>Inquiry Form</h2>
+        <form action="#" method="POST" onsubmit="return false;">
+          <div class="form-group">
+            <label class="form-label" for="client-name">Your Full Name</label>
+            <input
+              type="text"
+              id="client-name"
+              name="client-name"
+              class="form-control"
+              placeholder="E.g., Michael Jackson"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="client-email">Email Address</label>
+            <input
+              type="email"
+              id="client-email"
+              name="client-name"
+              class="form-control"
+              placeholder="michael@example.com"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="trip-interest"
+              >Desired Escape Region</label
+            >
+            <select
+              id="trip-interest"
+              name="trip-interest"
+              class="form-control"
+            >
+              <option>Maldives Islands</option>
+              <option>Banff Wilderness, Canada</option>
+              <option>Kyoto, Japan</option>
+              <option>Other / Bespoke Custom Request</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="client-notes"
+              >Describe Your Ideal Vacation</label
+            >
+            <textarea
+              id="client-notes"
+              name="client-notes"
+              class="form-control"
+              placeholder="Tell us about special occasions, favorite activities, or preferred hotel styles..."
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%">
+            Submit Request
+          </button>
+        </form>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" style="color: #ffffff"
+            >AURA<span>.</span></a
+          >
+          <p>
+            Designing premium worldwide journeys with tailored hospitality and
+            luxury accommodations since 2015.
+          </p>
+        </div>
+        <div class="footer-nav">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="tours.html">Luxury Tours</a></li>
+            <li><a href="hotels.html">Five-Star Hotels</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="gallery.html">Gallery Portfolio</a></li>
+            <li><a href="contact.html">Get in Touch</a></li>
+            <li><a href="contact.html">FAQ Help</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav">
+          <h4>Follow Us</h4>
+          <div class="footer-socials">
+            <a href="#" class="social-circle" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#" class="social-circle" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a href="#" class="social-circle" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          &copy; 2026 Aura Luxury Travel Ltd. Created for Web Programming Final
+          Project.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
